@@ -14,13 +14,13 @@ end
 describe GithubChart::Chart do
   describe '#render_svg' do
     it 'makes an SVG' do
-      expect(test_svg(:svg)).to include('Scalable Vector Graphic')
+      expect(test_svg(:svg)).to include('SVG XML document')
     end
   end
 
   describe '#render_svg_square' do
     it 'makes an SVG' do
-      expect(test_svg(:svg_square)).to include('Scalable Vector Graphic')
+      expect(test_svg(:svg_square)).to include('SVG XML document')
     end
   end
 end
