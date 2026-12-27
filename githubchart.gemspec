@@ -4,7 +4,7 @@ require 'githubchart/version'
 
 Gem::Specification.new do |s|
   s.name        = 'githubchart'
-  s.version     = GithubChart::VERSION
+  s.version     = ENV.fetch('GEM_VERSION', GithubChart::VERSION).delete_prefix('v')
   s.summary     = 'Generate an SVG of Github contributions data'
   s.description = 'Uses GithubStats to grab Github contributions scores and converts that into an SVG'
   s.authors     = ['Les Aker']
