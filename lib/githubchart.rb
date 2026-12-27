@@ -93,6 +93,7 @@ end
 
 ##
 # Add helper methods to Integer
+# rubocop:disable-next Style/OneClassPerFile
 class Integer
   ##
   # Add ordinalize to simplify converting to spoken string
